@@ -4,18 +4,88 @@ class MyRowDemo1 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: Center(
-        child: Container(
-          width: double.infinity,
-          height: 100,
-          color: Colors.blue,
-          child: Row(
-            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-            children: [
-              Icon(Icons.edit,size: 60,color: Colors.white,),
-              Icon(Icons.delete,size: 60,),
-              Icon(Icons.heart_broken,size: 60,)
-            ],
+      home: Scaffold(
+        body: Padding(padding: EdgeInsets.all(8.0),
+            child: SingleChildScrollView(// 👈 only horizontal scroll
+              child: Column(
+                children: [
+                  SingleChildScrollView(
+                    scrollDirection: Axis.horizontal,
+                    child: Row(
+                      children: [
+                        Container(
+                          margin: EdgeInsets.only(bottom: 11),
+                          height: 200,
+                          width: 200,
+                          color: Colors.red,
+                        ),
+                        Container(
+                          margin: EdgeInsets.only(bottom: 11),
+                          height: 200,
+                          width: 200,
+                          color: Colors.green,
+                        ),
+                        Container(
+                          margin: EdgeInsets.only(bottom: 11),
+                          height: 200,
+                          width: 200,
+                          color: Colors.yellow,
+                        ),
+                        Container(
+                          margin: EdgeInsets.only(bottom: 11),
+                          height: 200,
+                          width: 200,
+                          color: Colors.white10,
+                        ),
+                        Container(
+                          margin: EdgeInsets.only(bottom: 11),
+                          height: 200,
+
+                          color: Colors.red,
+                        ),
+                      ],
+                    ),
+                  ),
+
+                  Container(
+                    margin: EdgeInsets.only(bottom: 11),
+                    height: 200,
+
+                    color: Colors.red,
+                  ),
+
+                  Container(
+                    margin: EdgeInsets.only(bottom: 11),
+                    height: 200,
+
+                    color: Colors.red,
+                  ),
+                  SizedBox(width: 10),
+                  Container(
+                    margin: EdgeInsets.only(bottom: 11),
+                    height: 200,
+
+                    color: Colors.red,
+                  ),
+
+                  Container(
+                    margin: EdgeInsets.only(bottom: 11),
+                    height: 200,
+
+                    color: Colors.red,
+                  ),
+
+                  Container(
+                    margin: EdgeInsets.only(bottom: 11),
+                    height: 200,
+
+                    color: Colors.red,
+                  ),
+
+
+                ],
+
+            ),
           ),
         ),
       ),
